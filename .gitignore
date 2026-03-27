@@ -1,0 +1,38 @@
+# Build artefacts
+/build/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE / editor
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# macOS
+.DS_Store
+
+# log, local configs
+*.log
+
+# for portability: ignored objects
+*.obj
+*.o
+*.exe
+*.out
+*.app
+
+# GLM FetchContent dependencies (si se restaura en repo)
+glm-src/
+glm-build/
+glm-subbuild/
+
+# Generated binaries
+**/app
+
+# keep only source and docs
